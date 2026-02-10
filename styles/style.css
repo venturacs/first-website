@@ -1,0 +1,60 @@
+html {
+  background-color: #ffffff;
+  font-size: 12px;
+  font-family: "Google Sans", sans-serif;
+}
+
+body {
+  width: 900px;
+  margin: 0 auto;
+  background-color: #050409;
+  padding: 0 20px 20px 20px;
+  border: 5px solid black;
+}
+
+h1 {
+  font-size: 45px;
+  color: #ffffff;
+  margin: 0;
+  padding: 5px 0;
+  text-align: center;
+}
+
+h2 {
+  font-size: 35px;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h3 {
+  font-size: 30px;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h4 {
+  font-size: 25px;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+p,
+li {
+  font-size: 20px;
+  color: #ced7df;
+  line-height: 1;
+  letter-spacing: 0px;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 70%;
+}
+
